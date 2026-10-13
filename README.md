@@ -43,6 +43,8 @@ Website không chỉ là nơi trưng bày sản phẩm mà còn tập trung tố
 * **Lập trình viên:** Lê Thanh Danh
 * **Mã số sinh viên:** 2451050005
 * **Lớp:** DH24IT02
+* **Vai trò:** Lọc Giá, Bảng Size và Tìm kiếm 
+* * **Lập trình viên:** Nguyễn Thành Ân
 * **Dự án:** Đồ án môn học Thiết kế web (năm 1)
 
 ---
